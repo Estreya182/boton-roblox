@@ -1,0 +1,34 @@
+local boton = script.Parent
+local puerta = workspace.puerta
+local posOriginal = boton.Position
+local laserA = _____
+local listo = true
+
+puerta.BrickColor = BrickColor.new("Really red")
+boton.BrickColor = BrickColor.new("Really red")
+
+boton._____:Connect(function(parte)
+	if _____ and parte.Parent:FindFirstChild("Humanoid") then
+		listo = _____
+		laserA = _____ laserA
+		local color = BrickColor.new(if laserA then "Really red" else "_____")
+		puerta.BrickColor = _____
+		boton._____ = color
+		puerta._____ = laserA
+		puerta.Transparency = if laserA then _____ else _____
+		boton.Position = _____ - Vector3.new(0, _____, 0)
+		local sonido = boton:FindFirstChild("ALARM OFFICAL")
+		if sonido then sonido:_____() end
+		task.wait(_____)
+		boton.Position = _____
+		task.wait(0.7)
+		listo = _____
+	end
+end)
+
+puerta.Touched:Connect(function(parte)
+	local humanoid = parte.Parent:FindFirstChild("Humanoid")
+	if _____ and humanoid then
+		humanoid.Health = _____
+	end
+end)
